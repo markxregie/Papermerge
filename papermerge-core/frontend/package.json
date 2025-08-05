@@ -1,0 +1,11 @@
+{
+  "name": "Papermerge DMS UI",
+  "packageManager": "yarn@4.9.2",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  }
+}

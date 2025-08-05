@@ -1,0 +1,7 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/hooks" },
+    { "path": "apps/hooks.dev" }
+  ]
+}
